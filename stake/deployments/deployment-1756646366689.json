@@ -1,0 +1,46 @@
+{
+  "network": {
+    "name": "sepolia",
+    "chainId": "11155111"
+  },
+  "deployer": "0x800cce342909cb66d856473f0c17063C44BF3925",
+  "timestamp": "2025-08-31T13:19:26.418Z",
+  "blockNumber": 9103751,
+  "contracts": {
+    "MetaNodeToken": {
+      "address": "0x6776607473CB1A1c0468cF40ef4684cE77B43c91",
+      "name": "MetaNode Token",
+      "symbol": "MNT",
+      "initialSupply": "10000000.0"
+    },
+    "StakeContract": {
+      "address": "0xEBdc148286812B03f589b6A2922a9EC1305b2274",
+      "rewardPerBlock": "1.0",
+      "startBlock": 0
+    },
+    "MockERC20": {
+      "address": "0x9CbD42ADF5cb51ddeF24Efdc65cD2541382aB43f",
+      "name": "Mock Stake Token",
+      "symbol": "MST",
+      "supply": "1000000"
+    }
+  },
+  "pools": [
+    {
+      "id": 0,
+      "name": "ETH Pool",
+      "stTokenAddress": "0x0000000000000000000000000000000000000000",
+      "weight": 100,
+      "minDepositAmount": "0.01",
+      "unstakeLockedBlocks": 100
+    },
+    {
+      "id": 1,
+      "name": "Mock Token Pool",
+      "stTokenAddress": "0x9CbD42ADF5cb51ddeF24Efdc65cD2541382aB43f",
+      "weight": 200,
+      "minDepositAmount": "10",
+      "unstakeLockedBlocks": 200
+    }
+  ]
+}
